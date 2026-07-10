@@ -17,6 +17,10 @@ app.use(express.json())
 const apiAuthRouter = require('./routes/api.auth')
 app.use('/api/auth', apiAuthRouter)
 
+const apiGoodsRouter = require('./routes/api.goods')
+app.use('/api/goods', apiGoodsRouter)
+
+
 app.use((err, req, res, next) => {
   console.error(err)
   res.status(err.statusCode || 500).json({ msg: err.message || 'Lỗi server' })
