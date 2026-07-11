@@ -5,9 +5,7 @@ A small warehouse/inventory management system for a coffee shop, built with
 
 This is a learning project — implemented step by step, one feature at a time,
 following the backend coding style of a reference project (mini-blog) and the
-frontend patterns of a React best-practices series. See [Docs](#docs) below
-for the full design doc, roadmap, and per-day build log.
-
+frontend patterns of a React best-practices series. 
 ---
 
 ## Domain
