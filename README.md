@@ -2,7 +2,6 @@
 
 A small warehouse/inventory management system for a coffee shop, built with
 **Express + MongoDB** on the backend and **React (Vite)** on the frontend.
-Rewritten from an original Java/JavaFX desktop app into a modern web stack.
 
 This is a learning project — implemented step by step, one feature at a time,
 following the backend coding style of a reference project (mini-blog) and the
